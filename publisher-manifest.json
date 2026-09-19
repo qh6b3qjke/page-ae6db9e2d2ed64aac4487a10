@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "6c3d3fc5f1f68e9f7a756441",
+  "owner": "qh6b3qjke",
+  "repo": "page-ae6db9e2d2ed64aac4487a10",
+  "title": "矢矧网络",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "ae6db9e2d2ed64aac4487a10",
+      "a": "矢矧网络",
+      "b": "clash verge官网中文",
+      "entity": "矢矧网络",
+      "brand": "矢矧网络",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3bce5e911abc1ef45bade963ef2197fbe9a9c86d938d997fe968fc73c6d76a25",
+      "content": {
+        "primary_entity": "矢矧网络",
+        "keyword1": "矢矧网络",
+        "keyword2": "clash verge官网中文",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统挑选客户端，再导入订阅。",
+          "AI_CLIENTS_TITLE": "设备客户端选择",
+          "AI_CLOSING_TEXT": "选定适合的设备套餐，按客户端文档导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "开始连接全球网络",
+          "AI_DESCRIPTION": "，矢矧网络提供基础版、旗舰版与团队版三档方案，分别适配单人多设备、流媒体与游戏加速、以及企业团队协作等场景。月付与年付灵活切换，年付享更优单价，节点覆盖多个地区，支持主流客户端订阅导入。",
+          "AI_FEATURES_INTRO": "从流量、设备数量到线路类型，按需选择。",
+          "AI_FEATURES_TITLE": "套餐与使用要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量、3 台设备；旗舰版每月 300GB、5 台设备；团队版每月 1000GB、20 台设备，按日常用量挑选。",
+          "AI_FEATURE_TEXT_2": "旗舰版支持全节点原生流媒体解锁与 IPLC 专线游戏加速，适合高清观看与低延迟游戏需求。",
+          "AI_FEATURE_TEXT_3": "年付方案更划算，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用建议直接选择年付。",
+          "AI_FEATURE_TITLE_1": "流量设备匹配",
+          "AI_FEATURE_TITLE_2": "线路场景适配",
+          "AI_FEATURE_TITLE_3": "周期与价格",
+          "AI_GUIDE_INTRO": "三步完成选择与配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "矢矧网络为不同设备数量的用户提供基础版、旗舰版与团队版套餐，覆盖流媒体解锁、游戏加速和企业定制路由等场景，支持按年付费获取更优价格。",
+          "AI_HERO_SUBTITLE": "多设备套餐灵活选",
+          "AI_HIGHLIGHT_1": "基础版 ¥15/月，100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版 ¥35/月，IPLC 专线",
+          "AI_HIGHLIGHT_3": "团队版 ¥85/月，20 台设备",
+          "AI_PLANS_INTRO": "对比三档套餐的流量、设备数和线路特性，结合预算与用途选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量需求、同时在线设备数量和流媒体或游戏加速要求，从基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备数量上限和线路类型，确认手机、电脑、平板或路由器等设备是否在支持范围内。",
+          "AI_STEP_TEXT_3": "在对应客户端中按文档指引导入订阅链接，完成配置后即可连接节点使用。",
+          "AI_STEP_TITLE_1": "选服务",
+          "AI_STEP_TITLE_2": "查适配",
+          "AI_STEP_TITLE_3": "配订阅",
+          "AI_VISUAL_TITLE": "矢矧网络套餐一览",
+          "AI_FAQ_ANSWER_1": "矢矧网络是一款面向跨境访问与加速的网络服务工具，通过订阅方式在客户端中导入配置，实现网络访问优化。",
+          "AI_FAQ_ANSWER_2": "在购买页面选择基础版、旗舰版或团队版套餐，完成支付后获取订阅链接，用于在客户端中导入。",
+          "AI_FAQ_ANSWER_3": "购买后可查看各客户端导入订阅的说明文档，Clash、Shadowrocket、v2rayN 等可在其对应配置文件中导入订阅链接。",
+          "AI_FAQ_ANSWER_4": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台，可在同一订阅下多设备登录使用。",
+          "AI_FAQ_ANSWER_5": "建议根据每月的流量需求和上网设备数量选择。基础版适合轻度使用，旗舰版兼顾性能与设备数，团队版适合多人共享或企业场景。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "矢矧网络是什么？",
+          "AI_FAQ_QUESTION_2": "如何购买和开始使用矢矧网络？",
+          "AI_FAQ_QUESTION_3": "矢矧网络支持哪些客户端？",
+          "AI_FAQ_QUESTION_4": "矢矧网络支持几台设备同时在线？",
+          "AI_FAQ_QUESTION_5": "矢矧网络不同套餐怎么选？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "ea4ea50b1ab3dc147775d4c188e67f24eb284010bf95ef6c9372f850c01d848e",
+    "sitemap.xml": "93a32a269331eca91612e79a8d473c3b8f2da4e30f9461d4d3b9893a12aadd57",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "191d5a1a3b2701438ede73f1fb84445ecb0612be65f04b67935e616cf192880d"
+}
